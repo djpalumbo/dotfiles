@@ -93,7 +93,7 @@ pacstrap -i /mnt --noconfirm                                                   \
   picom                                                                        \
   brightnessctl                                                                \
   dunst                                                                        \
-  python-pywal  feh                                                            \
+  python-pywal16  feh                                                          \
   redshift  python-xdg                                                         \
   darkman  xsettingsd  jq                                                      \
 \
