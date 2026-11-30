@@ -119,7 +119,7 @@ pacstrap -i /mnt --noconfirm                                                   \
   zsh                                                                          \
   git  github-cli                                                              \
   neovim  xclip  python-pynvim  nodejs  npm                                    \
-  ranger  highlight  atool  w3m                                                \
+  yazi  ueberzugpp  bat  highlight                                             \
   fzf  the_silver_searcher                                                     \
   speedcrunch  bc                                                              \
   p7zip                                                                        \

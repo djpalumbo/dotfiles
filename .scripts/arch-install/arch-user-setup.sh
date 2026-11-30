@@ -65,6 +65,8 @@ git init
 git remote add origin https://github.com/djpalumbo/dotfiles.git
 git fetch --all
 git reset --hard origin/master
+# yazi plugins pinned in ~/.config/yazi/package.toml (relative-motions)
+ya pkg install
 # You'll want to run the following:
 #gh auth login
 

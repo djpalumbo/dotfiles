@@ -1,0 +1,25 @@
+# Only what differs from yazi's defaults, which are compiled in; see
+# https://github.com/sxyazi/yazi/tree/main/yazi-config/preset
+
+[mgr]
+# Same as ranger's column_ratios: bigger preview pane
+ratio = [ 1, 3, 4 ]
+
+[opener]
+# Same flags as ~/.scripts/theme/apply: -e skips wal's own reloads, which would
+# race wal-set's polybar relaunch
+wallpaper = [
+	{ run = 'wal -q -e -i %s1 -o "$HOME/.scripts/theme/wal-set"', desc = "Set as wallpaper", for = "linux" },
+]
+
+[open]
+prepend_rules = [
+	{ mime = "image/*", use = [ "open", "wallpaper", "reveal" ] },
+]
+
+[plugin]
+# Highlight code in the terminal's ANSI colors so it follows pywal
+prepend_previewers = [
+	{ mime = "text/*", run = "ansi-code" },
+	{ mime = "application/{mbox,javascript,wine-extension-ini}", run = "ansi-code" },
+]

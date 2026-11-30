@@ -1,0 +1,135 @@
+# Only additions to yazi's default keymap, which is compiled in; see
+# https://github.com/sxyazi/yazi/tree/main/yazi-config/preset
+
+[[mgr.prepend_keymap]]
+on   = "!"
+run  = 'shell "$SHELL" --block'
+desc = "Open $SHELL here (exit to return)"
+
+[[mgr.prepend_keymap]]
+on   = "<F3>"
+# Like ranger's fullscreen preview: highlighted in the terminal's ANSI colors
+# (follows pywal), in less (j/k, d/u, q). No -F, so short files don't
+# exit immediately.
+run  = "shell --block -- bat --color=always --paging=always --pager='less -R' --theme=ansi --style=plain %h"
+desc = "View hovered file fullscreen"
+
+# Vim-style counts (8j, 3k, 10gg, 2yy, ...): relative-motions plugin
+[[mgr.prepend_keymap]]
+on   = "1"
+run  = "plugin relative-motions 1"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "2"
+run  = "plugin relative-motions 2"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "3"
+run  = "plugin relative-motions 3"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "4"
+run  = "plugin relative-motions 4"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "5"
+run  = "plugin relative-motions 5"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "6"
+run  = "plugin relative-motions 6"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "7"
+run  = "plugin relative-motions 7"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "8"
+run  = "plugin relative-motions 8"
+desc = "Move in relative steps"
+
+[[mgr.prepend_keymap]]
+on   = "9"
+run  = "plugin relative-motions 9"
+desc = "Move in relative steps"
+
+# Like ranger: [ / ] move to the previous/next sibling directory (local plugin)
+[[mgr.prepend_keymap]]
+on   = "["
+run  = "plugin parent-arrow -1"
+desc = "Previous directory in parent"
+
+[[mgr.prepend_keymap]]
+on   = "]"
+run  = "plugin parent-arrow 1"
+desc = "Next directory in parent"
+
+# Tabs move from [ / ] to gt / gT, as in ranger
+[[mgr.prepend_keymap]]
+on   = [ "g", "t" ]
+run  = "tab_switch 1 --relative"
+desc = "Switch to next tab"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "T" ]
+run  = "tab_switch -1 --relative"
+desc = "Switch to previous tab"
+
+# Bookmarks, from ranger's ('<key> to jump). Add more here, then restart yazi.
+[[mgr.prepend_keymap]]
+on   = [ "'", "'" ]
+run  = "back"
+desc = "Back to previous directory"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "r" ]
+run  = "cd ~/repos"
+desc = "~/repos"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "s" ]
+run  = "cd ~/.scripts"
+desc = "~/.scripts"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "c" ]
+run  = "cd ~/.config"
+desc = "~/.config"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "d" ]
+run  = "cd ~/Downloads"
+desc = "~/Downloads"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "g" ]
+run  = "cd ~/gdrive"
+desc = "~/gdrive"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "o" ]
+run  = 'cd "~/Obsidian Vault"'
+desc = "~/Obsidian Vault"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "n" ]
+run  = "cd ~/norns"
+desc = "~/norns"
+
+[[mgr.prepend_keymap]]
+on   = [ "'", "h" ]
+run  = "cd ~"
+desc = "~"
+
+# Moved here from yazi's default gt, which is now next tab
+[[mgr.prepend_keymap]]
+on   = [ "'", "t" ]
+run  = "plugin trash"
+desc = "Trash bin"
