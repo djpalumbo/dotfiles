@@ -14,7 +14,18 @@ on   = "<F3>"
 run  = "shell --block -- bat --color=always --paging=always --pager='less -R' --theme=ansi --style=plain %h"
 desc = "View hovered file fullscreen"
 
-# Vim-style counts (8j, 3k, 10gg, 2yy, ...): relative-motions plugin
+[[mgr.prepend_keymap]]
+on   = "l"
+run  = "plugin smart-enter"
+desc = "Enter directory, or open file (like ranger)"
+
+[[mgr.prepend_keymap]]
+on   = "<Right>"
+run  = "plugin smart-enter"
+desc = "Enter directory, or open file (like ranger)"
+
+# Vim-style counts (8j, 3k, 10gg, 2yy, 3H, ...): relative-motions plugin
+# (vendored; counted H/L step through history instead of switching tabs)
 [[mgr.prepend_keymap]]
 on   = "1"
 run  = "plugin relative-motions 1"
