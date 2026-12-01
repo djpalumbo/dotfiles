@@ -108,7 +108,6 @@ pacstrap -i /mnt --noconfirm                                                   \
   code                                                                         \
   gimp  inkscape                                                               \
   audacity                                                                     \
-  libreoffice                                                                  \
   zathura  zathura-pdf-mupdf  zathura-djvu                                     \
   gucharmap                                                                    \
   cups  sane  sane-airscan  python-pillow                                      \

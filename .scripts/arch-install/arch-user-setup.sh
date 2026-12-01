@@ -27,6 +27,8 @@ yay -S --noconfirm                                                             \
 \
   insync                                                                       \
 \
+  wordcraft-bin  gridcraft-bin                                                 \
+\
   spotify                                                                      \
   polybar-spotify                                                              \
 \
